@@ -1,0 +1,50 @@
+/* ========================================
+   MOBILE MENU FIX - HIGHEST PRIORITY
+   ======================================== */
+
+/* Force menu to be on top of everything */
+@media (max-width: 768px) {
+  /* Navigation wrapper - always on top when scrolling */
+  .navigation {
+    z-index: 10000 !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+  }
+
+  /* Hamburger toggle - always visible and on top */
+  .mobile-menu-toggle {
+    position: relative !important;
+    z-index: 10003 !important;
+    display: block !important;
+  }
+
+  /* Mobile menu backdrop */
+  .mobile-menu-backdrop {
+    z-index: 10001 !important;
+  }
+
+  /* Mobile menu panel - slides in from right */
+  .nav-menu {
+    z-index: 10002 !important;
+  }
+
+  /* Force all page sections below navigation */
+  .hero-section-quarry,
+  .about-section-quarry,
+  .categories-section-quarry,
+  .legacy-section-quarry,
+  .why-choose-section-quarry,
+  .gallery-section-quarry,
+  .contact-section-quarry {
+    z-index: 1 !important;
+    position: relative;
+  }
+
+  /* Ensure home container doesn't create overlap */
+  .home-container {
+    position: relative;
+    z-index: 1;
+  }
+}
